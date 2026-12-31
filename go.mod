@@ -1,6 +1,6 @@
 module github.com/koniferous22/dot-user-git-util
 
-go 1.21
+go 1.25.0
 
 require (
 	github.com/caarlos0/env v3.5.0+incompatible
@@ -23,7 +23,7 @@ require (
 	github.com/muesli/termenv v0.15.2 // indirect
 	github.com/rivo/uniseg v0.4.7 // indirect
 	github.com/stretchr/testify v1.8.4 // indirect
-	golang.org/x/sync v0.10.0 // indirect
+	golang.org/x/sync v0.21.0 // indirect
 	golang.org/x/sys v0.28.0 // indirect
-	golang.org/x/text v0.21.0 // indirect
+	golang.org/x/text v0.39.0 // indirect
 )
